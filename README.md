@@ -1,10 +1,17 @@
 # Token May Cry · 魔人评分
 
+[![Everywhere Mod](https://img.shields.io/badge/Everywhere-Mod-ff6fb5)](https://github.com/Sylinko/Everywhere)
+[![Just for Fun](https://img.shields.io/badge/purpose-just%20for%20fun-9b5cff)](#-纯属娱乐--just-for-fun)
+[![License MIT](https://img.shields.io/badge/license-MIT-4fc3ff)](LICENSE)
+[![Version v1.2.1](https://img.shields.io/badge/version-v1.2.1-ff4fa3)](https://github.com/rabbitism/token-may-cry/releases)
+
 给 Everywhere 的每一轮对话来一次浮夸的 Stylish Rank 结算：**D → C → B → A → S → SS → SSS**。
 
 每轮对话结束后，插件会读取这一轮的 token 消耗、生成速度、思考量、工具调用、代码输出等指标，折算成一个“风格分”，然后**直接在聊天窗口内部**（输入框上方的右下角）铺开一张自动消失的评分卡——不会另开窗口：评级字母先像老虎机一样从低到高滚动，再「哐」地砸在卡片中央；随之而来的还有冲击波、火花、余烬、斜切红黑底板、旋转放射光、风格槽和逐项加分拆解。评级越高，特效越夸张。
 
-> 以整活为主，分数并不严谨。灵感来自经典 Stylish Action 游戏的评级玩法，与 Capcom 没有任何关系，也没有使用其任何美术或商标素材。
+> [!IMPORTANT]
+> **纯属娱乐 · Just for Fun**
+> 这是一个整活向模组：评分规则没有任何严谨性或科学依据，不代表对模型质量、费用或效率的真实评价，也不应用于任何严肃决策。灵感来自经典 Stylish Action 游戏的评级玩法；本项目与 Capcom 及《Devil May Cry》系列没有任何关联、赞助或背书，也未使用其美术或商标素材。
 
 ---
 
@@ -202,3 +209,9 @@ TokenMayCry/
 ## 许可
 
 MIT
+
+## 标签 / Tags
+
+`#EverywhereMod` `#Everywhere` `#TokenMayCry` `#JustForFun` `#纯属娱乐` `#整活` `#StylishRank` `#TokenUsage` `#Gamification` `#Avalonia`
+
+> 再次强调：**Token May Cry 纯属娱乐**，图一乐就好。
