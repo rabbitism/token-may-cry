@@ -1,6 +1,6 @@
 {
   "id": "rabbitism.token-may-cry",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": "rabbitism",
   "entryType": "Rabbitism.TokenMayCry.TokenMayCryMod",
   "assembly": "TokenMayCry.dll",
@@ -17,8 +17,8 @@
     "zh-hans": "Token May Cry · 魔人评分"
   },
   "description": {
-    "en": "Rates every finished chat round with a flashy D-to-SSS Stylish Rank based on token usage, pace, reasoning and tool play.",
-    "zh-hans": "每轮对话结束后，把 token 消耗、生成速度、思考量与工具调用变成 D → SSS 级的浮夸风格评分，直接弹在聊天窗口上。"
+    "en": "Just for fun: rates every finished chat round with a flashy D-to-SSS Stylish Rank based on token usage, pace, reasoning and tool play. Not a serious benchmark.",
+    "zh-hans": "纯属娱乐：每轮对话结束后，把 token 消耗、生成速度、思考量与工具调用变成 D → SSS 级的浮夸风格评分，直接弹在聊天窗口上（评分仅供整活）。"
   },
   "readme": {
     "en": "README.md"

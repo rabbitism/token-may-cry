@@ -3,7 +3,7 @@
 [![Everywhere Mod](https://img.shields.io/badge/Everywhere-Mod-ff6fb5)](https://github.com/Sylinko/Everywhere)
 [![Just for Fun](https://img.shields.io/badge/purpose-just%20for%20fun-9b5cff)](#-纯属娱乐--just-for-fun)
 [![License MIT](https://img.shields.io/badge/license-MIT-4fc3ff)](LICENSE)
-[![Version v1.2.1](https://img.shields.io/badge/version-v1.2.1-ff4fa3)](https://github.com/rabbitism/token-may-cry/releases)
+[![Version v1.2.2](https://img.shields.io/badge/version-v1.2.2-ff4fa3)](https://github.com/rabbitism/token-may-cry/releases)
 
 给 Everywhere 的每一轮对话来一次浮夸的 Stylish Rank 结算：**D → C → B → A → S → SS → SSS**。
 
@@ -165,7 +165,7 @@ cd TokenMayCry
 产物：
 
 - `stage/`：已校验的解包目录（含宿主生成的 `mod.json`）
-- `dist/rabbitism.token-may-cry-1.2.1.zip`：可导入的模组包
+- `dist/rabbitism.token-may-cry-1.2.2.zip`：可导入的模组包
 
 评分逻辑的纯逻辑自检：
 
