@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="../StyleRank.cs" Link="StyleRank.cs" />
+    <Compile Include="../ScoreModels.cs" Link="ScoreModels.cs" />
+    <Compile Include="../StyleScore.cs" Link="StyleScore.cs" />
+    <Compile Include="../DemoRounds.cs" Link="DemoRounds.cs" />
+  </ItemGroup>
+</Project>

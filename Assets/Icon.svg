@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFA7DA"/>
+      <stop offset="0.48" stop-color="#C4A1FF"/>
+      <stop offset="1" stop-color="#7CE1FF"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#FFF9E6"/>
+      <stop offset="1" stop-color="#FFE59A"/>
+    </linearGradient>
+    <linearGradient id="heart" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FF8FD0"/>
+      <stop offset="0.55" stop-color="#FF5AAE"/>
+      <stop offset="1" stop-color="#FF2F87"/>
+    </linearGradient>
+    <linearGradient id="crown" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3B0"/>
+      <stop offset="0.5" stop-color="#FFD75E"/>
+      <stop offset="1" stop-color="#FFA53A"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <clipPath id="squircle">
+      <rect x="10" y="10" width="236" height="236" rx="64"/>
+    </clipPath>
+  </defs>
+
+  <!-- pastel squircle -->
+  <g clip-path="url(#squircle)">
+    <rect x="10" y="10" width="236" height="236" fill="url(#bg)"/>
+    <circle cx="80" cy="58" r="86" fill="#FFFFFF" opacity="0.20"/>
+    <circle cx="212" cy="198" r="74" fill="#FFFFFF" opacity="0.14"/>
+  </g>
+  <rect x="10" y="10" width="236" height="236" rx="64" fill="none" stroke="#4B2466" stroke-width="8"/>
+  <rect x="17.5" y="17.5" width="221" height="221" rx="57.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.5"/>
+
+  <!-- tiny background dots -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <circle cx="34" cy="130" r="3"/>
+    <circle cx="220" cy="128" r="3.2"/>
+    <circle cx="48" cy="204" r="2.5"/>
+    <circle cx="212" cy="56" r="2.5"/>
+  </g>
+
+  <!-- crest, slightly tilted for playfulness -->
+  <g transform="rotate(-5 128 126)">
+    <!-- star shadow + star -->
+    <path d="M 128.0 42.0 L 150.9 84.4 L 198.4 93.1 L 165.1 128.1 L 171.5 175.9 L 128.0 155.0 L 84.5 175.9 L 90.9 128.1 L 57.6 93.1 L 105.1 84.4 Z"
+          transform="translate(0 7)" fill="#4B2466" opacity="0.34" filter="url(#blur)"/>
+    <path d="M 128.0 42.0 L 150.9 84.4 L 198.4 93.1 L 165.1 128.1 L 171.5 175.9 L 128.0 155.0 L 84.5 175.9 L 90.9 128.1 L 57.6 93.1 L 105.1 84.4 Z"
+          fill="url(#star)" stroke="#4B2466" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 128.0 42.0 L 150.9 84.4 L 198.4 93.1 L 165.1 128.1 L 171.5 175.9 L 128.0 155.0 L 84.5 175.9 L 90.9 128.1 L 57.6 93.1 L 105.1 84.4 Z"
+          transform="translate(128 116) scale(0.86) translate(-128 -116)" fill="none"
+          stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- heart shadow + heart -->
+    <path d="M 128 152 C 120 143 95 128 95 110 C 95 96 112 91 128 105 C 144 91 161 96 161 110 C 161 128 136 143 128 152 Z"
+          transform="translate(0 4)" fill="#4B2466" opacity="0.28"/>
+    <path d="M 128 152 C 120 143 95 128 95 110 C 95 96 112 91 128 105 C 144 91 161 96 161 110 C 161 128 136 143 128 152 Z"
+          fill="url(#heart)" stroke="#4B2466" stroke-width="7" stroke-linejoin="round"/>
+    <ellipse cx="111" cy="107" rx="11" ry="7" fill="#FFFFFF" opacity="0.74" transform="rotate(-28 111 107)"/>
+    <circle cx="103" cy="121" r="3" fill="#FFFFFF" opacity="0.55"/>
+
+    <!-- little crown -->
+    <path d="M 101 50 L 106 27 L 118 38 L 128 19 L 138 38 L 150 27 L 155 50 Z"
+          fill="url(#crown)" stroke="#4B2466" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="106" cy="27" r="4.2" fill="#FFF9DC" stroke="#4B2466" stroke-width="2.5"/>
+    <circle cx="128" cy="19" r="4.6" fill="#FFF9DC" stroke="#4B2466" stroke-width="2.5"/>
+    <circle cx="150" cy="27" r="4.2" fill="#FFF9DC" stroke="#4B2466" stroke-width="2.5"/>
+  </g>
+
+  <!-- sparkles -->
+  <path d="M 48 58 L 52.5 69.5 L 64 74 L 52.5 78.5 L 48 90 L 43.5 78.5 L 32 74 L 43.5 69.5 Z" fill="#FFFFFF"/>
+  <path d="M 209 76 L 212 85 L 221 88 L 212 91 L 209 100 L 206 91 L 197 88 L 206 85 Z" fill="#FFE98A"/>
+  <path d="M 204 167 L 206.5 174 L 213.5 176.5 L 206.5 179 L 204 186 L 201.5 179 L 194.5 176.5 L 201.5 174 Z" fill="#FFFFFF"/>
+  <path d="M 52 170 L 54.5 177 L 61.5 179.5 L 54.5 182 L 52 189 L 49.5 182 L 42.5 179.5 L 49.5 177 Z" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- SSS badge -->
+  <rect x="82" y="198" width="92" height="30" rx="15" fill="#4B2466" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="128" y="213.5" text-anchor="middle"
+        font-family="'Arial Rounded MT Bold', 'Arial Black', sans-serif" font-size="21" font-weight="900"
+        letter-spacing="2.5" fill="#FFE9A6">SSS</text>
+</svg>

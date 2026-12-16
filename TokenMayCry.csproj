@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>Popme.TokenMayCry</RootNamespace>
+    <AssemblyName>TokenMayCry</AssemblyName>
+    <EnableDefaultAvaloniaItems>false</EnableDefaultAvaloniaItems>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <EverywhereHost Condition="'$(EverywhereHost)' == ''">C:\Program Files\Everywhere</EverywhereHost>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="*.cs" />
+  </ItemGroup>
+
+  <!--
+    Host assemblies are compile-time references only (Private=false): Everywhere loads
+    the mod into its own collectible AssemblyLoadContext and provides these assemblies.
+    Nothing host-owned is copied into the mod package.
+  -->
+  <ItemGroup>
+    <Reference Include="Everywhere.Modding.Abstractions">
+      <HintPath>$(EverywhereHost)\Everywhere.Modding.Abstractions.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Everywhere.Core">
+      <HintPath>$(EverywhereHost)\Everywhere.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Everywhere.Abstractions">
+      <HintPath>$(EverywhereHost)\Everywhere.Abstractions.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Everywhere.I18N.Abstractions">
+      <HintPath>$(EverywhereHost)\Everywhere.I18N.Abstractions.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.AI.Abstractions">
+      <HintPath>$(EverywhereHost)\Microsoft.Extensions.AI.Abstractions.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="CommunityToolkit.Mvvm">
+      <HintPath>$(EverywhereHost)\CommunityToolkit.Mvvm.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Avalonia.Base">
+      <HintPath>$(EverywhereHost)\Avalonia.Base.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Avalonia.Controls">
+      <HintPath>$(EverywhereHost)\Avalonia.Controls.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

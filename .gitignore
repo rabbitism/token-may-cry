@@ -1,0 +1,9 @@
+bin/
+obj/
+stage/
+dist/
+tools/ModPacker/bin/
+tools/ModPacker/obj/
+ScoreLab/bin/
+ScoreLab/obj/
+Everywhere.local.props
