@@ -1,4 +1,4 @@
-namespace Popme.TokenMayCry;
+namespace Rabbitism.TokenMayCry;
 
 /// <summary>
 /// Turns token usage into a completely unscientific but deeply satisfying Stylish Rank.

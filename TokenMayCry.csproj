@@ -5,7 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
-    <RootNamespace>Popme.TokenMayCry</RootNamespace>
+    <RootNamespace>Rabbitism.TokenMayCry</RootNamespace>
     <AssemblyName>TokenMayCry</AssemblyName>
     <EnableDefaultAvaloniaItems>false</EnableDefaultAvaloniaItems>
     <EnableDefaultItems>false</EnableDefaultItems>

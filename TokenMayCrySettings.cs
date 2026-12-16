@@ -1,7 +1,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace Popme.TokenMayCry;
+namespace Rabbitism.TokenMayCry;
 
 public enum RevealStyle
 {

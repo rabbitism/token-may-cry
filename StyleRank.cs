@@ -1,4 +1,4 @@
-namespace Popme.TokenMayCry;
+namespace Rabbitism.TokenMayCry;
 
 /// <summary>
 /// Stylish-action style letter grades, from "Dismal" all the way up to "Smokin' Sexy Style".

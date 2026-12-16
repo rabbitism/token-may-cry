@@ -1,4 +1,4 @@
-namespace Popme.TokenMayCry;
+namespace Rabbitism.TokenMayCry;
 
 /// <summary>
 /// Raw, UI-independent metrics collected from one completed chat round (one user prompt

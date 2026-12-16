@@ -1,7 +1,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace Popme.TokenMayCry;
+namespace Rabbitism.TokenMayCry;
 
 /// <summary>Small local record persisted in the mod's DataDirectory.</summary>
 internal sealed class TokenMayCryRecord

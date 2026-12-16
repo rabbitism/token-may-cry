@@ -10,7 +10,7 @@ using Everywhere.Configuration;
 using Everywhere.I18N;
 using Everywhere.Modding.Abstractions;
 
-namespace Popme.TokenMayCry;
+namespace Rabbitism.TokenMayCry;
 
 /// <summary>
 /// Owns the polling loop, the optional ForegroundOperationCompleted hook, local records

@@ -1,8 +1,8 @@
 {
-  "id": "popme.token-may-cry",
+  "id": "rabbitism.token-may-cry",
   "version": "1.2.1",
-  "author": "popme",
-  "entryType": "Popme.TokenMayCry.TokenMayCryMod",
+  "author": "rabbitism",
+  "entryType": "Rabbitism.TokenMayCry.TokenMayCryMod",
   "assembly": "TokenMayCry.dll",
   "framework": "net11.0-windows10.0.19041.0",
   "hostVersion": "[1.0.0-canary.20261214.40,2.0.0-0)",

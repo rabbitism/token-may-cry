@@ -1,6 +1,6 @@
 using Everywhere.Modding.Abstractions;
 
-namespace Popme.TokenMayCry;
+namespace Rabbitism.TokenMayCry;
 
 public sealed class TokenMayCryMod : IMod, IAsyncDisposable
 {

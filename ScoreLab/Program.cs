@@ -1,4 +1,4 @@
-using Popme.TokenMayCry;
+using Rabbitism.TokenMayCry;
 
 var failures = new List<string>();
 

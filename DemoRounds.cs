@@ -1,4 +1,4 @@
-namespace Popme.TokenMayCry;
+namespace Rabbitism.TokenMayCry;
 
 /// <summary>
 /// Deterministic fake rounds used by the developer preview carousel (--dev-host) and by ScoreLab.

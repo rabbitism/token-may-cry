@@ -140,7 +140,7 @@
 
 没有对话也能看效果：
 
-- 在模组的 `DataDirectory`（`~/.everywhere/mods-data/popme.token-may-cry/`）里放一个空的 `demo.flag` 文件并重新加载模组；
+- 在模组的 `DataDirectory`（`~/.everywhere/mods-data/rabbitism.token-may-cry/`）里放一个空的 `demo.flag` 文件并重新加载模组；
 - 或者设置环境变量 `TOKEN_MAY_CRY_DEMO=1` 后启动；
 - 以 `--dev-host` 启动 Everywhere（Mod Dev Host 即如此启动）时也会自动进入演示；如果 DevHost 里没有聊天窗口，会临时创建一个深色的「Chat Preview Host (DevHost)」预览窗口来承载卡片（仅演示模式、仅 DevHost；正式模式永远不会新建窗口）。
 
@@ -158,7 +158,7 @@ cd TokenMayCry
 产物：
 
 - `stage/`：已校验的解包目录（含宿主生成的 `mod.json`）
-- `dist/popme.token-may-cry-1.2.1.zip`：可导入的模组包
+- `dist/rabbitism.token-may-cry-1.2.1.zip`：可导入的模组包
 
 评分逻辑的纯逻辑自检：
 

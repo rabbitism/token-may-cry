@@ -2,7 +2,7 @@ using System.Collections.Immutable;
 using System.Text;
 using Everywhere.Chat;
 
-namespace Popme.TokenMayCry;
+namespace Rabbitism.TokenMayCry;
 
 /// <summary>
 /// Reads the current chat path through public chat models and folds the latest round
